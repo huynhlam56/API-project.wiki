@@ -1,3 +1,4 @@
+```js
 Spots: 
   Create: 
     * Only signed in users can create a spot 
@@ -34,3 +35,4 @@ Reviews:
   Read:
     * There will be review(s) for each spot. If there are none, then a heading with "Be the first to write a review" will show
     * Anyone can read reviews regardless if they are logged in or not 
+```
